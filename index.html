@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div class="center-ui">
+    <p>ANALYZING...</p>
+    <h1 id="genre-display">CLICK TO START</h1>
+  </div>
+
+  <main class="content">
+    <section class="score-board">
+      <div class="score-item">POP: <span id="count-pop">0</span></div>
+      <div class="score-item">ROCK: <span id="count-rock">0</span></div>
+      <div class="score-item">EDM: <span id="count-edm">0</span></div>
+      <div class="score-item">HIPHOP: <span id="count-hiphop">0</span></div>
+      <div class="score-item">R&B: <span id="count-rb">0</span></div>
+    </section>
+
+    <section class="playlist-section">
+      <h3>Discovery Log</h3>
+      <div id="history-list"></div>
+    </section>
+  </main>
+  
+  <script src="sketch.js"></script>
+</body>
+</html>
